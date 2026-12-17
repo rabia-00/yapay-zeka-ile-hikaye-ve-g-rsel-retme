@@ -1,0 +1,31 @@
+# Yapay Zekâ ile Hikâye ve Görsel Üretme
+
+Bu proje, üretken yapay zekâ araçlarının günlük hayatta karşılaşılan bir problemin çözümünde nasıl kullanılabileceğini, etkili prompt yazımının çıktı kalitesine etkisini ve farklı yapay zekâ modellerinin karşılaştırılmasını göstermek amacıyla hazırlanmıştır.
+
+## 1. Seçilen Problem
+Günümüzde ilkokul çağındaki çocukların (7–9 yaş) günlük ekran süresi arttıkça kitap okuma alışkanlığı azalmaktadır. Bunun yanında geri dönüşüm, su tasarrufu ve çevre bilinci gibi soyut konular klasik anlatımla sunulduğunda çocukların ilgisini çekmekte zorlanmaktadır. Veli ve öğretmenler ise yaş grubuna uygun, eğlenceli ve görsel açıdan zengin materyal bulmakta güçlük çekmektedir.
+
+## 2. Çözüm Amacı
+Bu çalışmada üretken yapay zekâ araçlarından yararlanılarak çocukların ilgisini çekecek **kısa, eğlenceli ve görsellerle desteklenmiş bir dijital hikâye (mini resimli e-kitap)** üretilmesi amaçlanmıştır. Hikâye, geri dönüşüm ve doğa sevgisini günlük hayattan örneklerle anlatarak hem okuma keyfi kazandırmayı hem de veli/öğretmenlerin kullanabileceği somut bir içerik sunmayı hedefler.
+
+## 3. Kullanılan Yapay Zekâ Araçları
+* **Araç 1:** ChatGPT (hikâye kurgusu, karakter tasarımı, metin ve görsel üretimi)
+* **Araç 2:** Gemini (aynı promptların çapraz testi ve çıktı karşılaştırması)
+
+## 4. Depo (Repository) Yapısı
+* `README.md` — Ödevin amacı, problem tanımı, kullanılan araçlar ve genel açıklama
+* `promptlar.md` — En az 5 farklı ilk prompt ve bunların geliştirilmiş hâlleri
+* `karsilastirma.md` — İlk/iyileştirilmiş prompt farkları ve iki yapay zekâ aracının çıktı karşılaştırmaları
+* `sonuc.md` — Bilgi doğrulama notları, karşılaşılan sorunlar, yapay zekânın avantajları/sınırlılıkları ve öğrenci değerlendirmesi
+* `ekran-goruntuleri/` — Uygulama ve test sürecine ait ekran görüntüleri
+* `ciktilar/` — Oluşturulan nihai hikâye metni ve görseller
+
+## 5. Nasıl İncelenir?
+1. Öncelikle `promptlar.md` dosyasından promptların gelişim sürecini inceleyebilirsiniz.
+2. Ardından `karsilastirma.md` dosyasından araçlar arası ve öncesi/sonrası analizleri okuyabilirsiniz.
+3. Sürece ait kanıtlar için `ekran-goruntuleri/` klasörüne, bitmiş ürüne ulaşmak için `ciktilar/` klasörüne göz atabilirsiniz.
+
+---
+**Hazırlayan:** [rabia yarımbaş]  
+**Ders / Ödev:** Yapay Zekâ ile Hikâye ve Görsel Üretme  
+**Tarih:** Aralık 2026
